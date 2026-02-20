@@ -1,2 +1,3 @@
 Necessity drives innovation.
-Perfectionism hinders progress.
+Open Source amplifies it.\
+nuo18.github.io
